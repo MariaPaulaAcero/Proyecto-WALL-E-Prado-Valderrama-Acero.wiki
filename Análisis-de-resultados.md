@@ -1,1 +1,1 @@
-#jknj
+# Análisis teórico y simulado
