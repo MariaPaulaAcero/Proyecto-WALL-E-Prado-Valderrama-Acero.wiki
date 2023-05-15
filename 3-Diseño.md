@@ -17,7 +17,17 @@
 
 ## Así mismo, se logró conocer los materiales que se iban a utilizar para la elaboración de nuestra solución. Estos se eligieron con base en los criterios de diseño como lo es la funcionalidad que iba a tener dicho robot, simplicidad evitando el uso de microcontroladores o integrados y según las normas o requerimientos antes mencionados en la guía brindada por el profesor. Estos materiales son: 
 
-## LISTA DE MATERIALES ?????????
+* 2 diodos Zener 7.5v
+* 2 fotodiodos tanto emisores como receptores
+* 2 transistores NPN 2n2222
+* 2 transistores NPN BC548
+* Resistencias de 1kΩ
+* Resistencias de 100kΩ
+* Resistencias de 360Ω
+* Resistencias de ¿? Ω
+* Batería de 9volteos
+* 2 motores 
+
 
 ****
 
