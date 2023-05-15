@@ -15,4 +15,7 @@
 
 >### Lo antes mencionado con el fin de poder evidenciar que materiales se podrían implementar para el correcto funcionamiento de nuestro robot.
 
+## MATERIALES ???
+****
+
 ## El trabajo en equipo fue fundamental para llevar a cabo la adquisición de los componentes necesarios, la conexión del circuito, la generación de ideas, la construcción de WALL-E y la búsqueda de información. Gracias a esta colaboración, pudimos cumplir con la entrega puntual y lograr una completa elaboración de este robot seguidor de luz.
