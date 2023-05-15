@@ -1,4 +1,4 @@
-# los criterios de diseño del circuito 
+# Criterios de diseño del circuito 
 
 ## A la hora de realizar el diseño de nuestro WALL-E se tuvieron en cuenta los requerimiento y condiciones para su desarrollo los cuales fueron:
 *** 
