@@ -13,7 +13,7 @@
 
 ![image](https://github.com/MariaPaulaAcero/Proyecto-WALL-E-Prado-Valderrama-Acero/assets/78038428/3f1c3586-6ef9-40e7-b174-c398d4c0b104)
 
->### Lo antes mencionado con el fin de poder evidenciar que materiales se podrían implementar para el correcto funcionamiento de nuestro robot.
+### Lo antes mencionado con el fin de poder evidenciar que materiales se podrían implementar para el correcto funcionamiento de nuestro robot.
 
 ## Así mismo, se logró conocer los materiales que se iban a utilizar para la elaboración de nuestra solución. Estos se eligieron con base en los criterios de diseño como lo es la funcionalidad que iba a tener dicho robot, simplicidad evitando el uso de microcontroladores o integrados y según las normas o requerimientos antes mencionados en la guía brindada por el profesor. Estos materiales son: 
 
