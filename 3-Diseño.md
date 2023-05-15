@@ -15,7 +15,10 @@
 
 >### Lo antes mencionado con el fin de poder evidenciar que materiales se podrían implementar para el correcto funcionamiento de nuestro robot.
 
-## MATERIALES ???
+## Así mismo, se logró conocer los materiales que se iban a utilizar para la elaboración de nuestra solución. Estos se eligieron con base en los criterios de diseño como lo es la funcionalidad que iba a tener dicho robot, simplicidad evitando el uso de microcontroladores o integrados y según las normas o requerimientos antes mencionados en la guía brindada por el profesor. Estos materiales son: 
+
+## LISTA DE MATERIALES ?????????
+
 ****
 
 ## El trabajo en equipo fue fundamental para llevar a cabo la adquisición de los componentes necesarios, la conexión del circuito, la generación de ideas, la construcción de WALL-E y la búsqueda de información. Gracias a esta colaboración, pudimos cumplir con la entrega puntual y lograr una completa elaboración de este robot seguidor de luz.
