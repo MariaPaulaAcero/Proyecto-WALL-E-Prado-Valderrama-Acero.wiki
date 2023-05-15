@@ -1,11 +1,18 @@
 # los criterios de diseño del circuito 
 
-### Refinar las soluciones dadas a un problema planteado utilizando los conceptos vistos en clase, y validándolo a nivel de simulación.
+## A la hora de realizar el diseño de nuestro WALL-E se tuvieron en cuenta los requerimiento y condiciones para su desarrollo los cuales fueron:
+*** 
 
-### Trabajo en equipo - RPA: Planear el desarrollo del proyecto final y laboratorio, fomentando tanto una comunicación asertiva para el intercambio de ideas como el trabajo efectivo, identificándose como integrante de un equipo de trabajo
+>### Que el sistema contara con un interruptor para encender y apagar a WALL-E, evitando el uso de dip switch o switch simple. Además, se debía incluir indicadores luminosos (LEDs) para señalar cuando WALL-E estuviera encendido y en funcionamiento.
+>### Asimismo, fue necesario incorporar una fuente de alimentación portátil con un regulador de voltaje (Zener) para garantizar un suministro estable de energía.
+>### Para permitir que WALL-E siguiera la luz colocada al frente, se utilizarán fotodiodos. Estos componentes perdieron capturar la luz y que el robot se desplace en su dirección.
+>### El diseño del circuito electrónico además de lo antes mencionado hizo uso de los elementos resistivos y capacitivos necesarios, así como motores. Sin el uso de circuitos integrados (chips), tarjetas con microcontroladores, dip switch o switch simple.
 
-## dibujo 
-## simulación zener
-## circuito en fisico 
+## Posterior a esto, se realizó diferentes simulaciones iniciales para observar cual era el diseño más optimo, utilizando herramientas como tinkercad y proteus como lo podemos observar en la siguiente imagen.
+****
 
+![image](https://github.com/MariaPaulaAcero/Proyecto-WALL-E-Prado-Valderrama-Acero/assets/78038428/3f1c3586-6ef9-40e7-b174-c398d4c0b104)
 
+>### Lo antes mencionado con el fin de poder evidenciar que materiales se podrían implementar para el correcto funcionamiento de nuestro robot.
+
+## El trabajo en equipo fue fundamental para llevar a cabo la adquisición de los componentes necesarios, la conexión del circuito, la generación de ideas, la construcción de WALL-E y la búsqueda de información. Gracias a esta colaboración, pudimos cumplir con la entrega puntual y lograr una completa elaboración de este robot seguidor de luz.
