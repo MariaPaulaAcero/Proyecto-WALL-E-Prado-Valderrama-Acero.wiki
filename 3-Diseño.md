@@ -29,7 +29,7 @@
 
 * 2 diodos Zener 7.5v
 * 2 fotodiodos tanto emisores como receptores
-* 2 transistores NPN 2n2222
+* 2 transistores NPN 2n2222A
 * 2 transistores NPN BC548
 * Resistencias de 1kΩ
 * Resistencias de 100kΩ
