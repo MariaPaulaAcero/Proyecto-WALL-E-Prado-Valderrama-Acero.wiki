@@ -13,9 +13,19 @@
 
 ![image](https://github.com/MariaPaulaAcero/Proyecto-WALL-E-Prado-Valderrama-Acero/assets/78038428/3f1c3586-6ef9-40e7-b174-c398d4c0b104)
 
-## Lo antes mencionado con el fin de poder evidenciar que materiales se podrían implementar para el correcto funcionamiento de nuestro robot.
+### En la imagen anterior observamos dos simulaciones de diodos Zener uno de 5.1volteos y otros de 7.5voleteos que fue el que se utilizo en el circuito final.
 
-## Así mismo, se logró conocer los materiales que se iban a utilizar para la elaboración de nuestra solución. Estos se eligieron con base en los criterios de diseño como lo es la funcionalidad que iba a tener dicho robot, simplicidad evitando el uso de microcontroladores o integrados y según las normas o requerimientos antes mencionados en la guía brindada por el profesor. Estos materiales son: 
+### Durante el proceso de diseño de nuestra solución, exploramos diversas ideas. Una de ellas fue utilizar diodos zener conectados a un amplificador 741, utilizando su voltaje de entrada, y un fotodiodo en la entrada inversora. En la salida de este circuito conectaríamos un motor. Sin embargo, encontramos que este diseño no suministraba la corriente suficiente para que el motor funcionara adecuadamente a la hora de detectar luz en alguno de los fotodiodo.
+
+### Posteriormente, consideramos otra opción consistente en utilizar tres fotodiodos, cada uno con su correspondiente emisor y receptor. Uno de estos fotodiodos se encargaría de mover hacia adelante a nuestro robot, y contaría con su propio diodo zener de 7.5 voltios. Los otros dos fotodiodos serían responsables de determinar la dirección de nuestro WALL-E, utilizando un único diodo zener de 5.1 voltios. En este diseño, cada fotodiodo estaría conectado a su respectivo motor. Sin embargo, también encontramos que esta solución no era lo suficientemente óptima.
+
+### Finalmente, llegamos a nuestra idea final: el uso de dos diodos zener para regular la energía proveniente de nuestra batería de nueve voltios hacia los dos fotodiodos (uno por cada motor). Además, utilizamos dos transistores para cada motor, uno de ellos como inversor para controlar el encendido y apagado, mientras que el fotodiodo actuaba como amplificador.
+
+### Esta última propuesta nos permitió obtener un diseño más eficiente y óptimo para el funcionamiento de nuestro robot WALL-E.
+
+### Ahora bien, lo antes mencionado se realizó con el fin, de poder evidenciar que materiales se podrían implementar para el correcto funcionamiento de nuestro robot. 
+
+### Así mismo, se logró conocer los materiales que se iban a utilizar para la elaboración de nuestra solución. Estos se eligieron con base en los criterios de diseño como lo es la funcionalidad que iba a tener dicho robot, simplicidad evitando el uso de microcontroladores o integrados y según las normas o requerimientos antes mencionados en la guía brindada por el profesor. Estos materiales son: 
 
 * 2 diodos Zener 7.5v
 * 2 fotodiodos tanto emisores como receptores
@@ -31,4 +41,4 @@
 
 ****
 
-## El trabajo en equipo fue fundamental para llevar a cabo la adquisición de los componentes necesarios, la conexión del circuito, la generación de ideas, la construcción de WALL-E y la búsqueda de información. Gracias a esta colaboración, pudimos cumplir con la entrega puntual y lograr una completa elaboración de este robot seguidor de luz.
+### El trabajo en equipo fue fundamental para llevar a cabo la adquisición de los componentes necesarios, la conexión del circuito, la generación de ideas, la construcción de WALL-E y la búsqueda de información. Gracias a esta colaboración, pudimos cumplir con la entrega puntual y lograr una completa elaboración de este robot seguidor de luz.
