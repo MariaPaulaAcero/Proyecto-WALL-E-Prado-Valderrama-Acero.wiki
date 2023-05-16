@@ -31,10 +31,11 @@
 * 2 fotodiodos tanto emisores como receptores
 * 2 transistores NPN 2n2222A
 * 2 transistores NPN BC548
-* Resistencias de 1kΩ
-* Resistencias de 100kΩ
-* Resistencias de 360Ω
-* Resistencias de ¿? Ω
+* Resistencias de 1kΩ con 5% de tolerancia.
+* Resistencias de 100kΩ con 5% de tolerancia
+* Resistencias de 360Ω con 5% de tolerancia
+* Resistencias de 47Ω con 5% de tolerancia
+* Resistencias de ¿?Ω con 5% de tolerancia
 * Batería de 9volteos
 * 2 motores reductores de 3-9volteos 
 
